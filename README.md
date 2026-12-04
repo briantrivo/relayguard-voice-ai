@@ -6,6 +6,7 @@ Built for the **Twilio Voice AI Hackathon** (`https://twilio.devpost.com/`, **$3
 
 ## Live Demo & Media
 - **Live Interactive Web Simulator (GitHub Pages):** `https://briantrivo.github.io/relayguard-voice-ai/`
+- **Public 1080p YouTube Demo:** `https://youtu.be/rrUebYA2A1I`
 - **GitHub Repository:** `https://github.com/briantrivo/relayguard-voice-ai`
 - **Local Narrated 1080p Demo:** `demo/relayguard_demo_1080p.mp4`
 

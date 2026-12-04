@@ -5,6 +5,7 @@
 - **Hackathon:** Twilio Voice AI Hackathon (`https://twilio.devpost.com/`, **$30,000 USD cash**, Deadline: `2027-01-25 5:00 PM PST`)
 - **GitHub Repository:** `https://github.com/briantrivo/relayguard-voice-ai`
 - **Live Browser Simulator (GitHub Pages):** `https://briantrivo.github.io/relayguard-voice-ai/`
+- **Public 1080p Demo Video (YouTube):** `https://youtu.be/rrUebYA2A1I`
 - **Local 1080p Demo Video:** `d:\AGENT OHANA\relayguard-voice-ai\demo\relayguard_demo_1080p.mp4`
 
 ## Built With
