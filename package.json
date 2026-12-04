@@ -1,0 +1,21 @@
+{
+  "name": "relayguard-voice-ai",
+  "version": "1.0.0",
+  "description": "Real-time Twilio ConversationRelay Voice AI Agent with anti-spoofing guardrails, DTMF PIN verification, natural barge-in handling, and live browser WebSocket phone simulator.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "demo": "node src/cliDemo.mjs",
+    "test": "node --test tests/relayguard.test.mjs"
+  },
+  "keywords": [
+    "twilio",
+    "conversation-relay",
+    "voice-ai",
+    "twiml",
+    "websocket",
+    "guardrails",
+    "gemini"
+  ],
+  "license": "MIT"
+}
