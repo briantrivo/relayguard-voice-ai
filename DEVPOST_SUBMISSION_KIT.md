@@ -3,6 +3,7 @@
 - **Project Name:** RelayGuard Voice AI
 - **Tagline:** Guardrailed Twilio ConversationRelay voice agent with DTMF PIN gating, PII redaction, and instant barge-in handling.
 - **Hackathon:** Twilio Voice AI Hackathon (`https://twilio.devpost.com/`, **$30,000 USD cash**, Deadline: `2027-01-25 5:00 PM PST`)
+- **Submitted Devpost URL (`#1333300`, `Track 1: The Voice AI Agent`):** `https://devpost.com/software/relayguard-voice-ai`
 - **GitHub Repository:** `https://github.com/briantrivo/relayguard-voice-ai`
 - **Live Browser Simulator (GitHub Pages):** `https://briantrivo.github.io/relayguard-voice-ai/`
 - **Public 1080p Demo Video (YouTube):** `https://youtu.be/rrUebYA2A1I`
